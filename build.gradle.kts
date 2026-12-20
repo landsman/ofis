@@ -2,7 +2,7 @@
 import dev.detekt.gradle.Detekt
 
 plugins {
-    kotlin("multiplatform") version "2.4.21"
+    kotlin("multiplatform") version "2.5.0"
     id("org.jetbrains.compose") version "1.13.0"
     id("org.jetbrains.kotlin.plugin.compose") version "2.4.21"
     id("dev.detekt") version "2.0.0-alpha.7"
